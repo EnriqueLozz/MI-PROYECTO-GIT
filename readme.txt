@@ -1,1 +1,1 @@
-"Este es mi primer proyecto con git" 
+"Mi primer proyecto de git" 
